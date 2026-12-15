@@ -1,8 +1,8 @@
 ---
 title: "Local PC"
-subtitle: "Arquitectura comercial que combina identidad, funcionalidad y presencia urbana"
+subtitle: "Arquitectura comercial, combinando identidad, funcionalidad y urbanismo"
 cinematicTitle: "Identidad Comercial"
-cinematicText: "Un espacio contemporáneo donde la arquitectura, la identidad y la actividad comercial se encuentran en una nueva expresión urbana."
+cinematicText: "Diseñamos el espacio donde tu marca se hace visible. Proyectamos locales comerciales a partir de la identidad de cada marca y del lugar donde se instalan."
 category: "commercial"
 location: "Bella Vista, Corrientes"
 year: 2025
