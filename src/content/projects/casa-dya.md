@@ -1,8 +1,8 @@
 ---
 title: "Casa DyA"
 subtitle: "Una vivienda unifamiliar en el litoral correntino."
-cinematicTitle: "La arquitectura de un hogar a medida.</em>"
-cinematicText: "Potenciamos tus ideas originales, logrando la mejor version conjunta."
+cinematicTitle: "Casas a medida de quien las habita.</em>"
+cinematicText: "Diseñamos viviendas a partir del terreno, de tu día a día y de una idea original, potenciando la mejor versión conjunta"
 category: "residential"
 location: "Bella Vista, Corrientes"
 year: 2025
